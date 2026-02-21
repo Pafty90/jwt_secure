@@ -1,0 +1,134 @@
+.auth-container {
+    width: 380px;
+    padding: 40px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    color: white;
+    text-align: center;
+}
+
+.auth-container h1 {
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-container label {
+    text-align: left;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.auth-container input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+
+    transition: 0.3s ease;
+}
+
+.auth-container input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.auth-container input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.auth-container button {
+    margin-top: 10px;
+    margin-left: 6px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+    font-weight: 600;
+    font-size: 15px;
+
+    background: white;
+    color: #333;
+
+    transition: all 0.3s ease;
+}
+
+.auth-container button:hover {
+    background: #f8f9fc;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.auth-container p {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.auth-container p span {
+    display: block;
+    margin-top: 8px;
+}
+
+.auth-container a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+.glass-error {
+    background: rgba(255, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    padding: 10px 15px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.persistCheck {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-top: 1rem;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.persistCheck input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #ffffff;
+}
+
+.persistCheck label {
+    cursor: pointer;
+    user-select: none;
+}
